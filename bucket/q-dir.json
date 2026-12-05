@@ -1,5 +1,5 @@
 {
-    "version": "12.82",
+    "version": "12.87",
     "description": "A quad window file manager based on Windows File Explorer",
     "homepage": "https://www.softwareok.com/?seite=Freeware/Q-Dir",
     "license": {
@@ -9,7 +9,7 @@
     "architecture": {
         "64bit": {
             "url": "https://www.softwareok.com/Download/Q-Dir_Portable_x64.zip",
-            "hash": "e6185083898ec28d18fc8ddf1d4f39f9b4cd633ed3c8ab880bb344960ba52a68",
+            "hash": "ce6c5a16f509057e59990ddbd01cb0bf34c33dbbaa542867bf002f5e1e581275",
             "bin": [
                 [
                     "Q-Dir_x64.exe",
@@ -25,7 +25,7 @@
         },
         "32bit": {
             "url": "https://www.softwareok.com/Download/Q-Dir_Portable.zip",
-            "hash": "b56d10636028cf0362bda9e247684aa13c8d2343bbe7b64d947df91abe3dbb6e",
+            "hash": "42a8b82e58dff0a49468b346082b81b763584ad5929727043aade2616317bd5e",
             "bin": "Q-Dir.exe",
             "shortcuts": [
                 [
