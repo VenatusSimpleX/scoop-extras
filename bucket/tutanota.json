@@ -1,12 +1,12 @@
 {
-    "version": "355.260720.0",
+    "version": "376.261210.1",
     "homepage": "https://tutanota.com/",
     "description": "The official desktop client for Tutanota, the email service with a strong focus on security and privacy.",
     "license": "GPL-3.0",
     "architecture": {
         "64bit": {
             "url": "https://mail.tutanota.com/desktop/tutanota-desktop-win.exe#/dl.7z",
-            "hash": "e8b6a1842e338361711e62ba2d1d0e625639e7a1548806891b26a5194e99ab98"
+            "hash": "181960f349b0f2d859bbb6b2c4980337773040c3e988b57c03c30465affc9aa6"
         }
     },
     "extract_dir": "$PLUGINSDIR",
