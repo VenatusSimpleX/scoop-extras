@@ -1,5 +1,5 @@
 {
-    "version": "3.0.4",
+    "version": "3.0.5",
     "description": "Boosts Firefox, Skype, Chrome, Thunderbird in a single click.",
     "homepage": "https://www.crystalidea.com/speedyfox",
     "license": {
@@ -7,7 +7,7 @@
         "url": "https://www.crystalidea.com/eula"
     },
     "url": "https://www.crystalidea.com/downloads/speedyfox.zip",
-    "hash": "a19c18105cbefaad8efdfc1b521fa5831399451ba652e00c01d4463b7c8e0b74",
+    "hash": "3793299572cd9620c89e240bc8c9ace248e9b8eeb4c6c57d982acd63d1e8f577",
     "bin": "speedyfox.exe",
     "shortcuts": [
         [
