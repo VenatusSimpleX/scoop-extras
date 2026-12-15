@@ -1,5 +1,5 @@
 {
-    "version": "2026.11.05",
+    "version": "2026.12.10",
     "description": "A set of utilities to manage, diagnose, troubleshoot, and monitor a Windows environment.",
     "homepage": "https://docs.microsoft.com/en-us/sysinternals/",
     "license": {
@@ -7,7 +7,7 @@
         "url": "https://docs.microsoft.com/en-us/sysinternals/license-terms"
     },
     "url": "https://download.sysinternals.com/files/SysinternalsSuite.zip",
-    "hash": "e7f49d1f4477e416b3051636dc44929b20ae025b46a1ee4cd8c1f1e869af6ae6",
+    "hash": "bd7413705a4a7f09b8397f72719229323afee86811b0e44d7f54710110eea613",
     "checkver": {
         "url": "https://raw.githubusercontent.com/MicrosoftDocs/sysinternals/main/sysinternals/downloads/sysinternals-suite.md",
         "regex": "ms\\.date: (\\d+)/(\\d+)/(\\d+)",
