@@ -1,5 +1,5 @@
 {
-    "version": "1.101.68",
+    "version": "1.102.74",
     "description": "Secure, Fast & Private Web Browser with Adblocker",
     "homepage": "https://brave.com",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/brave-v1.101.68-win32-x64.zip",
-            "hash": "3b0d195a71f5264e5bd22195adc22cd7d97ec1189b217d6e9c1a7b1dab6db891"
+            "url": "https://github.com/brave/brave-browser/releases/download/v1.102.74/brave-v1.102.74-win32-x64.zip",
+            "hash": "3dbfe56871c692de2bc923024ef8ec542d723d3f7cc28759d01a9f0397453f36"
         },
         "32bit": {
-            "url": "https://github.com/brave/brave-browser/releases/download/v1.101.68/brave-v1.101.68-win32-ia32.zip",
-            "hash": "6af7683851ed33810eef214bfb8a7b345f48cefe6e8f99c52235644ff64bfbfe"
+            "url": "https://github.com/brave/brave-browser/releases/download/v1.102.74/brave-v1.102.74-win32-ia32.zip",
+            "hash": "83326cf8faa57e22724e9a59b01b511296769494ef2b06fb01ece3af07ae032c"
         }
     },
     "bin": [
